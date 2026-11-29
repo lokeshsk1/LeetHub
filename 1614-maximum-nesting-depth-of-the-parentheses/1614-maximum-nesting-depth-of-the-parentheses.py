@@ -1,14 +1,16 @@
 class Solution:
     def maxDepth(self, s: str) -> int:
         
-        open = 0
+        st = []
         res = 0
 
         for i in s:
+
             if i == '(':
-                open += 1
+                st.append(i)
+                res = max(res, len(st))
             elif i == ')':
-                open -= 1
-            res = max(res, open)
+                st.pop()
         
         return res
+            
