@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/lokeshsk1/LeetHub/tree/master/0763-partition-labels) |
 | [0812-rotate-string](https://github.com/lokeshsk1/LeetHub/tree/master/0812-rotate-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/lokeshsk1/LeetHub/tree/master/0953-verifying-an-alien-dictionary) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/lokeshsk1/LeetHub/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/lokeshsk1/LeetHub/tree/master/1143-longest-common-subsequence) |
 | [1302-delete-characters-to-make-fancy-string](https://github.com/lokeshsk1/LeetHub/tree/master/1302-delete-characters-to-make-fancy-string) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/lokeshsk1/LeetHub/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -659,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/lokeshsk1/LeetHub/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/lokeshsk1/LeetHub/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/lokeshsk1/LeetHub/tree/master/0901-online-stock-span) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/lokeshsk1/LeetHub/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lokeshsk1/LeetHub/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1552-build-an-array-with-stack-operations](https://github.com/lokeshsk1/LeetHub/tree/master/1552-build-an-array-with-stack-operations) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/lokeshsk1/LeetHub/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
