@@ -36,5 +36,5 @@ class Solution:
             st.append(push)
             num = 0
 
-        print(st)
+        # print(st)
         return sum(st)
