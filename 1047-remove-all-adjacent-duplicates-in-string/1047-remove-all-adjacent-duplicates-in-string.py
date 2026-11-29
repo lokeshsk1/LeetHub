@@ -2,14 +2,13 @@ class Solution:
     def removeDuplicates(self, s: str) -> str:
         
 
-        st = ""
-        s += ' '
+        st = []
 
         for i in s:
-            if len(st) >= 2 and st[-1] == st[-2]:
-                st = st[:-2]
+            if st and st[-1] == i:
+                st.pop()
+            else:
+                st.append(i)
             
-            st += i
-        
-        return st[:-1]
+        return "".join(st)
             
