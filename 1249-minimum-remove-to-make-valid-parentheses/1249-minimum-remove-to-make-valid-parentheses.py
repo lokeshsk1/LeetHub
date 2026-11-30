@@ -13,12 +13,9 @@ class Solution:
                 else:
                     remove.append(i)
         
-        for i in st:
-            remove.append(i)
 
         l = list(s)
-        # print(l)
-        for i in remove:
+        for i in remove + st:
             l[i] = ''
 
         return ''.join(l)
