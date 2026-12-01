@@ -1,24 +1,25 @@
 class Solution:
     def decodeString(self, s: str) -> str:
         
-        decoded = []
-        count = 0
+
+        num = 0
         st = []
-        
+        res = []
+
         for i in s:
-            
+
             if i.isdigit():
-                count = count*10 + int(i)
-            elif i.isalpha():
-                decoded.append(i)
-            elif i == '[':
-                st.append((decoded, count))
-                decoded = []
-                count = 0
+                num = (num*10) + int(i)
             elif i == ']':
-                prev_decoded , prev_count = st.pop()
-                decoded = prev_decoded + (decoded*prev_count)
+                prev_res, prev_num = st.pop()
+                res = prev_res + (res * prev_num)
+            elif i == '[':
+                st.append((res, num))
+                res = []
+                num = 0
+
+            else:
+                res.append(i)
         
-        print(decoded)
-        return "".join(decoded)
-            
+        return ''.join(res)
+                
