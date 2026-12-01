@@ -941,6 +941,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/lokeshsk1/LeetHub/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/lokeshsk1/LeetHub/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/lokeshsk1/LeetHub/tree/master/0200-number-of-islands) |
 ## Boyer–Moore Majority Vote Algorithm
