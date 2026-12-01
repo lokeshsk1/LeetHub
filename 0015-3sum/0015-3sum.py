@@ -14,8 +14,6 @@ class Solution:
                 j = i + 1
                 k = len(nums)-1
 
-                print(i, nums[i], j, nums[j], k, nums[k])
-
                 while j < k:
                     tot = nums[i] + nums[j] + nums[k]
                     if tot == 0:
@@ -26,10 +24,9 @@ class Solution:
 
                         j += 1
                         k -= 1
+
                     elif tot < 0:
                         j += 1
                     else:
                         k -= 1
         return res
-
-        # [0,0,0,0,0,1,1,2]
