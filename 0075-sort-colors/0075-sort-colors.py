@@ -1,29 +1,23 @@
 class Solution:
-    def sortColors(self, nums: List[int]) -> None:
+    def sortColors(self, nums: list[int]) -> None:
         """
         Do not return anything, modify nums in-place instead.
         """
         
-        l = 0
-        i = 0
-        r = len(nums)-1
+        zero_end = 0
+        one_end = 0
+        two_start = len(nums)-1
 
-        while i <= r:
-            if nums[i] == 0:
-                nums[l], nums[i] = nums[i], nums[l]
-                l += 1
-                i += 1
-            elif nums[i] == 2:
-                nums[r], nums[i] = nums[i], nums[r]
-                r -= 1
+        while one_end <= two_start:
+
+            if nums[one_end] == 0:
+                nums[zero_end], nums[one_end] = nums[one_end], nums[zero_end]
+                zero_end += 1
+                one_end += 1
+            elif nums[one_end] == 2:
+                nums[two_start], nums[one_end] = nums[one_end], nums[two_start]
+                two_start -= 1
             else:
-                i += 1
-            
-            
-            print(nums)
+                one_end += 1
         
-        # print(l,m)
-
-        # nums[:l] = [0]*l
-        # nums[l:m] = [1]*(m-l)
-        # nums[m:] = [2]*(len(nums)-m)
+        return nums
