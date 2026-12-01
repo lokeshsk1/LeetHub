@@ -1,19 +1,22 @@
 class Solution:
-    def trap(self, height: List[int]) -> int:
+    def trap(self, height: list[int]) -> int:
         
-        l = 0; r = len(height)-1
-        leftMax = height[l]; rightMax = height[r]
+        l = 0
+        r = len(height)-1
+
+        leftMax = height[0]
+        rightMax = height[len(height)-1]
+
         res = 0
 
-        while l < r:
-
+        while l <= r:
             if leftMax <= rightMax:
-                l += 1
                 leftMax = max(leftMax, height[l])
                 res += leftMax - height[l]
+                l += 1
             else:
-                r -= 1
                 rightMax = max(rightMax, height[r])
                 res += rightMax - height[r]
+                r -= 1
         
         return res
