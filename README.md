@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/lokeshsk1/LeetHub/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/lokeshsk1/LeetHub/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/lokeshsk1/LeetHub/tree/master/0006-zigzag-conversion) |
+| [0014-longest-common-prefix](https://github.com/lokeshsk1/LeetHub/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/lokeshsk1/LeetHub/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/lokeshsk1/LeetHub/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lokeshsk1/LeetHub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/lokeshsk1/LeetHub/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/lokeshsk1/LeetHub/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/lokeshsk1/LeetHub/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/lokeshsk1/LeetHub/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/lokeshsk1/LeetHub/tree/master/0033-search-in-rotated-sorted-array) |
@@ -954,6 +956,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/lokeshsk1/LeetHub/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/lokeshsk1/LeetHub/tree/master/0139-word-break) |
 ## Brute-Force Search
 |  |
