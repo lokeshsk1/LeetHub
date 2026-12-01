@@ -1,33 +1,35 @@
 class Solution:
-    def threeSum(self, nums: List[int]) -> List[List[int]]:
+    def threeSum(self, nums: list[int]) -> list[list[int]]:
         
-        res = []
         nums.sort()
+        res = []
 
         for i in range(len(nums)-2):
 
-            if i>0 and nums[i-1] == nums[i]:
-                continue
+            if nums[i] > 0:
+                break
 
-            left = i+1
-            right = len(nums)-1
+            if i == 0 or nums[i] != nums[i-1]:
 
-            while left < right:
+                j = i + 1
+                k = len(nums)-1
 
-                tripSum = nums[i] + nums[left] + nums[right]
+                print(i, nums[i], j, nums[j], k, nums[k])
 
-                if tripSum < 0:
-                    left += 1
-                elif tripSum > 0:
-                    right -= 1
-                else:
-                    trip = [nums[i], nums[left], nums[right]]
-                    res.append(trip)
-                    
-                    while left < right and nums[left] == nums[left+1]:
-                        left += 1
+                while j < k:
+                    tot = nums[i] + nums[j] + nums[k]
+                    if tot == 0:
+                        res.append([nums[i], nums[j], nums[k]])
 
-                    left += 1
-                    right -= 1
+                        while j < k and nums[j] == nums[j+1]:
+                            j += 1
 
+                        j += 1
+                        k -= 1
+                    elif tot < 0:
+                        j += 1
+                    else:
+                        k -= 1
         return res
+
+        # [0,0,0,0,0,1,1,2]
