@@ -3,8 +3,14 @@ class Solution:
         
         hmap = defaultdict(list)
 
-        for s in strs:
-            ss = "".join(sorted(s))
-            hmap[ss].append(s)
-            
-        return list(hmap.values())
+        for i in strs:
+            si = "".join(sorted(i))
+            hmap[si].append(i)
+        
+        # print(hmap)
+        
+        res = []
+        for v in hmap.values():
+            res.append(v)
+
+        return res
