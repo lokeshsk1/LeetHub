@@ -5,7 +5,7 @@ class Solution:
         r = len(height)-1
         res = 0
 
-        while l <= r:
+        while l < r:
 
             res = max(res, (r-l) * min(height[l], height[r]))
 
