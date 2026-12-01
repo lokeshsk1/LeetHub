@@ -4,7 +4,7 @@ class Solution:
 
         num = 0
         st = []
-        res = []
+        res = ""
 
         for i in s:
 
@@ -15,11 +15,11 @@ class Solution:
                 res = prev_res + (res * prev_num)
             elif i == '[':
                 st.append((res, num))
-                res = []
+                res = ""
                 num = 0
 
             else:
-                res.append(i)
+                res += i
         
-        return ''.join(res)
+        return res
                 
