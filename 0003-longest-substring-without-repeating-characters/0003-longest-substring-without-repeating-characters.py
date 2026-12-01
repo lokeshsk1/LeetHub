@@ -9,7 +9,7 @@ class Solution:
 
             if e in last_seen:
                 left = max(left, last_seen[e]+1)
-
+            
             res = max(res, right-left+1)
 
             last_seen[e] = right
