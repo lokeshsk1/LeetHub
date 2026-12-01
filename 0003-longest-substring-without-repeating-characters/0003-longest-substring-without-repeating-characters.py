@@ -1,18 +1,17 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
         
-        vis = set()
+        last_seen = dict()
         left = 0
         res = 0
 
-        for i,e in enumerate(s):
-            print(left, i)
-            if e not in vis:
-                res = max(res, i - left + 1)
-            else:
-                while e in vis:
-                    vis.remove(s[left])
-                    left += 1
-            vis.add(e)
+        for right, e in enumerate(s):
+
+            if e in last_seen:
+                left = max(left, last_seen[e]+1)
+
+            res = max(res, right-left+1)
+
+            last_seen[e] = right
 
         return res
