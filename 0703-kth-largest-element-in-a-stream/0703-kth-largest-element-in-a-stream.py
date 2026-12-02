@@ -1,15 +1,21 @@
 class KthLargest:
 
     def __init__(self, k: int, nums: list[int]):
-        self.pq = nums
+
+        self.pq = []
         self.k = k
-        
-        heapq.heapify(self.pq)
+
+        for i in nums:
+            heapq.heappush(self.pq, i)
+
         while len(self.pq) > k:
             heapq.heappop(self.pq)
-        print(self.pq)
+
+        # print(self.pq)
 
     def add(self, val: int) -> int:
+
+        # print(self.pq)
         heapq.heappush(self.pq, val)
 
         if len(self.pq) > self.k:
@@ -17,7 +23,7 @@ class KthLargest:
 
         return self.pq[0]
 
-        
+        # return -self.pq[0]
 
 
 # Your KthLargest object will be instantiated and called as such:
