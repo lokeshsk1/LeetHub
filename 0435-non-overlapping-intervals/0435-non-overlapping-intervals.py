@@ -1,16 +1,16 @@
 class Solution:
-    def eraseOverlapIntervals(self, intervals: List[List[int]]) -> int:
+    def eraseOverlapIntervals(self, intervals: list[list[int]]) -> int:
         
         intervals.sort(key = lambda x : x[1])
-        
+
+        i = 0
         res = 0
-        lastNonOverlap = 0
-        
-        for i in range(1, len(intervals)):
-            if intervals[i][0] < intervals[lastNonOverlap][1]:
+
+        for j in range(1, len(intervals)):
+
+            if intervals[j][0] < intervals[i][1]:
                 res += 1
             else:
-                lastNonOverlap = i
-                
-        return res
+                i = j
         
+        return res
