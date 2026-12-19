@@ -3,7 +3,6 @@ class Solution:
 
         dp = triangle
         r = len(dp)
-        c = len(dp[0])
 
         for i in range(1, r):
             for j in range(len(dp[i])):
