@@ -1,26 +1,23 @@
 class Solution:
-    def maximalSquare(self, matrix: List[List[str]]) -> int:
-
-        dp = matrix
+    def maximalSquare(self, matrix: list[list[str]]) -> int:
+        
+        r = len(matrix)
+        c = len(matrix[0])
         res = 0
 
-        for i in range(len(dp)):
-            for j in range(len(dp[0])):
-                dp[i][j] = int(dp[i][j])
-                res = max(res, dp[i][j])
+        for i in range(r):
+            for j in range(c):
 
-        for i in range(1, len(dp)):
-            for j in range(1, len(dp[0])):
+                matrix[i][j] = int(matrix[i][j])
 
-                if dp[i][j] == 0:
+                if i == 0 or j == 0:
+                    res = max(res, matrix[i][j] ** 2)
                     continue
 
-                mn = min(dp[i-1][j] , dp[i-1][j-1] , dp[i][j-1])
+                if matrix[i][j]:
+                    matrix[i][j] = min(matrix[i-1][j-1], matrix[i][j-1], matrix[i-1][j]) + 1
                 
-                dp[i][j] = mn + 1
-            
-                res = max(res, dp[i][j])
-
-        print(dp)
-        return res**2
+                res = max(res, matrix[i][j] ** 2)
         
+        print(matrix)
+        return res
