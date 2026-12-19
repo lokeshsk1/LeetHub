@@ -1,34 +1,33 @@
 class Solution:
-    def uniquePathsWithObstacles(self, obstacleGrid: List[List[int]]) -> int:
-
-        dp = obstacleGrid
-
-        if dp[0][0] == 1 or dp[-1][-1] == 1:
-            return 0
- 
-        m = len(dp)
-        n = len(dp[0])
-
-        for i in range(m):
-            for j in range(n):
-                if dp[i][j] == 1:
-                    dp[i][j] = 'X'
+    def uniquePathsWithObstacles(self, grid: list[list[int]]) -> int:
         
-        dp[0][0] = 1
-        # print(dp)
+        r = len(grid)
+        c = len(grid[0])
 
-        for i in range(m):
-            for j in range(n):
-                if dp[i][j] == 'X':
+        dp = [[0]*c for _ in range(r)]
+
+
+        for j in range(c):
+            if grid[0][j] != 1:
+                dp[0][j] = 1
+            else:
+                break
+        
+        for i in range(r):
+            if grid[i][0] != 1:
+                dp[i][0] = 1
+            else:
+                break
+        
+        for i in range(1, r):
+            for j in range(1, c):
+                if grid[i][j] == 1:
                     continue
-                if i>0 and dp[i-1][j] != 'X':
-                    dp[i][j] = dp[i-1][j]
-                if j > 0 and dp[i][j-1] != 'X':
-                    dp[i][j] += dp[i][j-1]
                 
+                if grid[i-1][j] != 1:
+                    dp[i][j] += dp[i-1][j]
+                if grid[i][j-1] != 1:
+                    dp[i][j] += dp[i][j-1]
+        
         # print(dp)
-        
         return dp[-1][-1]
-
-        
-        
