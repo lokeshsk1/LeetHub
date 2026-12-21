@@ -4,8 +4,6 @@ class Solution:
         p3, p2, p1 = 0, 1, 1
 
         for i in range(n):
-            p3, p2, p1 = p2, p1, p1+p2+p3
+            p3, p2, p1 = p2, p1, p3+p2+p1
         
         return p3
-
-        # 0, 0, 1, 1, 2, 4
