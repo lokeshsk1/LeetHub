@@ -3,15 +3,14 @@ class Solution:
         
         r = len(grid); c = len(grid[0])
 
-        prevRow = grid[0]
+        prevRow = grid[0][:]
 
         for i in range(1, r):
             currRow = grid[i][:]
-            prevRow_first = prevRow[0]
             # print(prevRow)
 
             for j in range(c):
-                grid[i][j] += grid[i-1][0] + moveCost[prevRow_first][j]
+                best = float('inf')
 
                 for k in range(c):
                     prevRow_ele = prevRow[k]
@@ -19,9 +18,11 @@ class Solution:
 
                     # print(currRow[j], prevRow_ele, prevRow_ele_cost)
 
-                    grid[i][j] = min(grid[i][j], currRow[j] + grid[i-1][k] + prevRow_ele_cost)
+                    best = min(best, grid[i-1][k] + prevRow_ele_cost)
+                
+                grid[i][j] += best
 
-            prevRow = currRow
+            prevRow = currRow[:]
         
 
         # print(grid)
