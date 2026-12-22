@@ -20,6 +20,6 @@ class Solution:
                 
                 # prevRow = currRow[:]
 
-        print(grid)
+        # print(grid)
 
         return min(grid[-1])
