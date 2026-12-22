@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1458-max-dot-product-of-two-subsequences](https://github.com/lokeshsk1/LeetHub/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1626-best-team-with-no-conflicts](https://github.com/lokeshsk1/LeetHub/tree/master/1626-best-team-with-no-conflicts) |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/lokeshsk1/LeetHub/tree/master/1700-minimum-time-to-make-rope-colorful) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/lokeshsk1/LeetHub/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/lokeshsk1/LeetHub/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/lokeshsk1/LeetHub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/lokeshsk1/LeetHub/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1626-best-team-with-no-conflicts](https://github.com/lokeshsk1/LeetHub/tree/master/1626-best-team-with-no-conflicts) |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/lokeshsk1/LeetHub/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1882-process-tasks-using-servers](https://github.com/lokeshsk1/LeetHub/tree/master/1882-process-tasks-using-servers) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/lokeshsk1/LeetHub/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1940-maximum-xor-for-each-query](https://github.com/lokeshsk1/LeetHub/tree/master/1940-maximum-xor-for-each-query) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/lokeshsk1/LeetHub/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/lokeshsk1/LeetHub/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
