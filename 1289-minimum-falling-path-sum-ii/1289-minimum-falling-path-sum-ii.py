@@ -3,23 +3,14 @@ class Solution:
         
         r = len(grid); c = len(grid[0])
 
-        # prevRow = grid[0][:]
-
         for i in range(1, r):
+
+            min1, min2 = heapq.nsmallest(2, grid[i-1])
+
             for j in range(c):
 
-                # currRow = grid[i][:]
-                best = float('inf')
-
-                for k in range(c):
-                    if j == k:
-                        continue
-                    best = min(best, grid[i-1][k])
-
-                grid[i][j] += best
+                grid[i][j] += min1 if grid[i-1][j]!=min1 else min2
                 
-                # prevRow = currRow[:]
-
         # print(grid)
 
         return min(grid[-1])
