@@ -1,20 +1,20 @@
 class Solution:
     def findLongestChain(self, pairs: list[list[int]]) -> int:
         
-        n = len(pairs)
         pairs.sort(key = lambda x : x[0])
-        # print(pairs)
 
-        dp = [1]*n
-        res = 1
+        n = len(pairs)
+        dp = [[1,pairs[i][1]] for i in range(n)]
 
-        for i in range(n):
+        # print(dp)
+
+        for i in range(1, n):
             for j in range(i):
-                if pairs[i][0] > pairs[j][1]:
-                    dp[i] = max(dp[i], dp[j]+1)
+                if dp[i][0] < (dp[j][0] + 1) and pairs[j][1] < pairs[i][0]:
+                    dp[i][0] = max(dp[i][0], dp[j][0]+1)
+                    dp[i][1] = pairs[j][1]
+        
 
-            res = max(res, dp[i])
-            
-        print(dp)
+        # print(dp)
 
-        return res
+        return dp[-1][0]
