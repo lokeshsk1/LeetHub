@@ -13,7 +13,7 @@ class Solution:
                 if self.isPred(words[j], words[i]):
                     dp[i] = max(dp[i], dp[j]+1)
         
-        print(dp)
+        # print(dp)
         return max(dp)
 
 
