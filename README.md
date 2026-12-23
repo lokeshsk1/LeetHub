@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/lokeshsk1/LeetHub/tree/master/1025-divisor-game) |
 | [1027-longest-arithmetic-subsequence](https://github.com/lokeshsk1/LeetHub/tree/master/1027-longest-arithmetic-subsequence) |
 | [1035-uncrossed-lines](https://github.com/lokeshsk1/LeetHub/tree/master/1035-uncrossed-lines) |
+| [1049-last-stone-weight-ii](https://github.com/lokeshsk1/LeetHub/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/lokeshsk1/LeetHub/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/lokeshsk1/LeetHub/tree/master/1143-longest-common-subsequence) |
 | [1191-k-concatenation-maximum-sum](https://github.com/lokeshsk1/LeetHub/tree/master/1191-k-concatenation-maximum-sum) |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1035-uncrossed-lines](https://github.com/lokeshsk1/LeetHub/tree/master/1035-uncrossed-lines) |
 | [1041-available-captures-for-rook](https://github.com/lokeshsk1/LeetHub/tree/master/1041-available-captures-for-rook) |
 | [1046-last-stone-weight](https://github.com/lokeshsk1/LeetHub/tree/master/1046-last-stone-weight) |
+| [1049-last-stone-weight-ii](https://github.com/lokeshsk1/LeetHub/tree/master/1049-last-stone-weight-ii) |
 | [1191-k-concatenation-maximum-sum](https://github.com/lokeshsk1/LeetHub/tree/master/1191-k-concatenation-maximum-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/lokeshsk1/LeetHub/tree/master/1207-unique-number-of-occurrences) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/lokeshsk1/LeetHub/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
@@ -1064,6 +1066,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/lokeshsk1/LeetHub/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/lokeshsk1/LeetHub/tree/master/0518-coin-change-ii) |
+| [1049-last-stone-weight-ii](https://github.com/lokeshsk1/LeetHub/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -1084,4 +1087,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/lokeshsk1/LeetHub/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/lokeshsk1/LeetHub/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
