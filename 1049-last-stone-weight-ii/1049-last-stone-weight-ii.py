@@ -7,7 +7,9 @@ class Solution:
         # posSUm + negSum = total
         ## 2*posSum = target + total => posSum = target + total // 2
 
-        targetSum = sum(stones) // 2
+        tot = sum(stones)
+        targetSum = tot // 2
+        
         dp = [False]*(targetSum+1)
         dp[0] = True
 
@@ -16,10 +18,10 @@ class Solution:
                 if dp[i-s]:
                     dp[i] = True 
                 
-        print(dp)
+        # print(dp)
         
         for i in range(targetSum, -1, -1):
             if dp[i]:
-                return sum(stones) - 2*i
+                return tot - 2*i
 
         return 0
