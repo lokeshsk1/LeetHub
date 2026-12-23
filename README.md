@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0413-arithmetic-slices](https://github.com/lokeshsk1/LeetHub/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/lokeshsk1/LeetHub/tree/master/0435-non-overlapping-intervals) |
+| [0474-ones-and-zeroes](https://github.com/lokeshsk1/LeetHub/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/lokeshsk1/LeetHub/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/lokeshsk1/LeetHub/tree/master/0516-longest-palindromic-subsequence) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/lokeshsk1/LeetHub/tree/master/0242-valid-anagram) |
 | [0394-decode-string](https://github.com/lokeshsk1/LeetHub/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/lokeshsk1/LeetHub/tree/master/0402-remove-k-digits) |
+| [0474-ones-and-zeroes](https://github.com/lokeshsk1/LeetHub/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/lokeshsk1/LeetHub/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/lokeshsk1/LeetHub/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/lokeshsk1/LeetHub/tree/master/0583-delete-operation-for-two-strings) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/lokeshsk1/LeetHub/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0456-132-pattern](https://github.com/lokeshsk1/LeetHub/tree/master/0456-132-pattern) |
 | [0463-island-perimeter](https://github.com/lokeshsk1/LeetHub/tree/master/0463-island-perimeter) |
+| [0474-ones-and-zeroes](https://github.com/lokeshsk1/LeetHub/tree/master/0474-ones-and-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/lokeshsk1/LeetHub/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/lokeshsk1/LeetHub/tree/master/0496-next-greater-element-i) |
@@ -1058,6 +1061,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/lokeshsk1/LeetHub/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/lokeshsk1/LeetHub/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/lokeshsk1/LeetHub/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
@@ -1078,5 +1082,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/lokeshsk1/LeetHub/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/lokeshsk1/LeetHub/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
