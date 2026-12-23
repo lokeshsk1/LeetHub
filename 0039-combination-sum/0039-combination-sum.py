@@ -2,6 +2,7 @@ class Solution:
     def combinationSum(self, candidates: list[int], target: int) -> list[list[int]]:
         
         dp = [[] for _ in range(target+1)]
+        
         dp[0] = [[]]
 
         for c in candidates:
