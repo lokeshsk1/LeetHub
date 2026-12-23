@@ -12,12 +12,10 @@ class Solution:
             if zeros > m and ones > n:
                 continue
 
-            for z in range(m, -1, -1):
-                for o in range(n, -1, -1):
+            for z in range(m, zeros-1, -1):
+                for o in range(n, ones-1, -1):
 
-                    if z - zeros >= 0 and o - ones >= 0:
-
-                        dp[z][o] = max(dp[z][o], dp[z-zeros][o-ones] + 1)
+                    dp[z][o] = max(dp[z][o], dp[z-zeros][o-ones] + 1)
 
                     # print(dp)
 
