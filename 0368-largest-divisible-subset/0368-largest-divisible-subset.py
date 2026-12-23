@@ -1,26 +1,29 @@
 class Solution:
-    def largestDivisibleSubset(self, nums: List[int]) -> List[int]:
+    def largestDivisibleSubset(self, nums: list[int]) -> list[int]:
         
         nums.sort()
-
         n = len(nums)
+        dp = [[] for _ in range(n)]
 
-        dp = [[nums[i]] for i in range(n)]
-        res = [nums[0]]
+        for i in range(n):
+            dp[i] = [nums[i]]
 
-        for i in range(1, len(nums)):
+        res = 1
+        resl = dp[0]
+
+        for i in range(1, n):
             for j in range(i):
-                curr = [nums[i]]
-                for k in dp[j]:
-                    if nums[i] % k == 0 or k % nums[i] == 0:
-                        curr.append(k)
-                    
-                if len(curr) > len(dp[i]):
-                    dp[i] = curr
-                    
-            if len(dp[i]) > len(res):
-                res = dp[i]
+                # print(nums[i], nums[j])
+                if nums[i] % nums[j] == 0 or nums[j] % nums[i] == 0:
+                    if len(dp[i]) < len(dp[j]) + 1:
+                        dp[i] = dp[j][:]
+                        dp[i].append(nums[i])
             
-            # print(dp)
+            res = max(res, len(dp[i]))
+            if res == len(dp[i]):
+                resl = dp[i]
 
-        return res
+        print(dp)
+
+        return resl
+                
